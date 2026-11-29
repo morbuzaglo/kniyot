@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-22T09:44:46.477Z",
-  "finishedAt": "2026-11-22T09:50:12.767Z",
+  "startedAt": "2026-11-29T10:21:12.198Z",
+  "finishedAt": "2026-11-29T10:23:09.766Z",
   "options": {
     "sources": [
       "shufersal",
@@ -26,18 +26,18 @@
       "status": "ok",
       "files": 3,
       "filesFailed": 0,
-      "rawItems": 20829,
-      "products": 14001,
+      "rawItems": 20806,
+      "products": 13994,
       "merge": {
-        "added": 146,
-        "updated": 89,
-        "unchanged": 13766,
-        "mergedByBarcode": 30,
+        "added": 105,
+        "updated": 285,
+        "unchanged": 13604,
+        "mergedByBarcode": 26,
         "mergedLoose": 0
       },
       "error": null,
-      "fetchedAt": "2026-11-22T09:44:46.719Z",
-      "lastSuccess": "2026-11-22T09:44:46.719Z"
+      "fetchedAt": "2026-11-29T10:21:12.470Z",
+      "lastSuccess": "2026-11-29T10:21:12.470Z"
     },
     {
       "id": "ramilevy",
@@ -45,18 +45,18 @@
       "status": "ok",
       "files": 2,
       "filesFailed": 0,
-      "rawItems": 18915,
-      "products": 15887,
+      "rawItems": 18923,
+      "products": 15889,
       "merge": {
-        "added": 716,
-        "updated": 132,
-        "unchanged": 15039,
-        "mergedByBarcode": 92,
+        "added": 483,
+        "updated": 729,
+        "unchanged": 14677,
+        "mergedByBarcode": 47,
         "mergedLoose": 0
       },
       "error": null,
-      "fetchedAt": "2026-11-22T09:44:52.633Z",
-      "lastSuccess": "2026-11-22T09:44:52.633Z"
+      "fetchedAt": "2026-11-29T10:21:17.933Z",
+      "lastSuccess": "2026-11-29T10:21:17.933Z"
     },
     {
       "id": "osherad",
@@ -64,36 +64,36 @@
       "status": "ok",
       "files": 1,
       "filesFailed": 0,
-      "rawItems": 5908,
-      "products": 5908,
+      "rawItems": 5865,
+      "products": 5865,
       "merge": {
-        "added": 44,
-        "updated": 32,
-        "unchanged": 5832,
-        "mergedByBarcode": 32,
+        "added": 47,
+        "updated": 34,
+        "unchanged": 5784,
+        "mergedByBarcode": 30,
         "mergedLoose": 0
       },
       "error": null,
-      "fetchedAt": "2026-11-22T09:44:59.784Z",
-      "lastSuccess": "2026-11-22T09:44:59.784Z"
+      "fetchedAt": "2026-11-29T10:21:25.690Z",
+      "lastSuccess": "2026-11-29T10:21:25.690Z"
     }
   ],
   "totals": {
-    "inDB": 28511,
-    "inCatalog": 28511,
-    "withBarcode": 26983,
-    "withImages": 517,
+    "inDB": 29146,
+    "inCatalog": 29146,
+    "withBarcode": 27533,
+    "withImages": 519,
     "overridesApplied": 0
   },
   "rlImages": null,
   "enrich": {
-    "checked": 297,
-    "fromCache": 234,
-    "found": 95,
-    "images": 19,
-    "notFound": 202,
-    "failed": 3,
-    "skippedByLimit": 26185
+    "checked": 299,
+    "fromCache": 278,
+    "found": 78,
+    "images": 2,
+    "notFound": 221,
+    "failed": 1,
+    "skippedByLimit": 26716
   },
   "errors": []
 }
