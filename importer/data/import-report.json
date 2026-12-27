@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-20T08:07:26.263Z",
-  "finishedAt": "2026-12-20T08:22:19.623Z",
+  "startedAt": "2026-12-27T08:48:14.075Z",
+  "finishedAt": "2026-12-27T08:51:40.684Z",
   "options": {
     "sources": [
       "shufersal",
@@ -26,71 +26,74 @@
       "status": "ok",
       "files": 3,
       "filesFailed": 0,
-      "rawItems": 20695,
-      "products": 13916,
+      "rawItems": 20644,
+      "products": 13866,
       "merge": {
-        "added": 115,
-        "updated": 86,
-        "unchanged": 13715,
-        "mergedByBarcode": 31,
+        "added": 95,
+        "updated": 81,
+        "unchanged": 13690,
+        "mergedByBarcode": 27,
         "mergedLoose": 0
       },
       "error": null,
-      "fetchedAt": "2026-12-20T08:07:26.425Z",
-      "lastSuccess": "2026-12-20T08:07:26.425Z"
+      "fetchedAt": "2026-12-27T08:48:14.228Z",
+      "lastSuccess": "2026-12-27T08:48:14.228Z"
     },
     {
       "id": "ramilevy",
       "name": "רמי לוי",
-      "status": "error",
-      "files": 0,
+      "status": "ok",
+      "files": 1,
       "filesFailed": 0,
-      "rawItems": 0,
-      "products": 0,
-      "merge": null,
-      "error": "https://url.publishedprices.co.il/login: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-      "fetchedAt": "2026-12-20T08:07:30.668Z",
-      "lastSuccess": "2026-12-13T15:57:25.237Z"
+      "rawItems": 3412,
+      "products": 3412,
+      "merge": {
+        "added": 10,
+        "updated": 1155,
+        "unchanged": 2247,
+        "mergedByBarcode": 5,
+        "mergedLoose": 0
+      },
+      "error": null,
+      "fetchedAt": "2026-12-27T08:48:18.119Z",
+      "lastSuccess": "2026-12-27T08:48:18.119Z"
     },
     {
       "id": "osherad",
       "name": "אושר עד",
-      "status": "error",
-      "files": 0,
+      "status": "ok",
+      "files": 1,
       "filesFailed": 0,
-      "rawItems": 0,
-      "products": 0,
-      "merge": null,
-      "error": "https://url.publishedprices.co.il/login: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-      "fetchedAt": "2026-12-20T08:08:06.154Z",
-      "lastSuccess": "2026-12-13T15:57:33.092Z"
+      "rawItems": 5759,
+      "products": 5759,
+      "merge": {
+        "added": 56,
+        "updated": 47,
+        "unchanged": 5656,
+        "mergedByBarcode": 47,
+        "mergedLoose": 0
+      },
+      "error": null,
+      "fetchedAt": "2026-12-27T08:48:21.624Z",
+      "lastSuccess": "2026-12-27T08:48:21.624Z"
     }
   ],
   "totals": {
-    "inDB": 30223,
-    "inCatalog": 30223,
-    "withBarcode": 28519,
-    "withImages": 522,
+    "inDB": 30384,
+    "inCatalog": 30384,
+    "withBarcode": 28673,
+    "withImages": 524,
     "overridesApplied": 0
   },
   "rlImages": null,
   "enrich": {
-    "checked": 291,
-    "fromCache": 132,
-    "found": 79,
-    "images": 1,
-    "notFound": 212,
-    "failed": 9,
-    "skippedByLimit": 27698
+    "checked": 298,
+    "fromCache": 255,
+    "found": 82,
+    "images": 2,
+    "notFound": 216,
+    "failed": 2,
+    "skippedByLimit": 27851
   },
-  "errors": [
-    {
-      "source": "ramilevy",
-      "error": "https://url.publishedprices.co.il/login: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-    },
-    {
-      "source": "osherad",
-      "error": "https://url.publishedprices.co.il/login: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-    }
-  ]
+  "errors": []
 }
